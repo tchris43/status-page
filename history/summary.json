@@ -4,7 +4,7 @@
     "url": "https://pizza.nextevent.click",
     "icon": "https://icons.duckduckgo.com/ip3/pizza.nextevent.click.ico",
     "slug": "jwt-pizza",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
@@ -13,7 +13,7 @@
     "time": 181,
     "timeDay": 114,
     "timeWeek": 147,
-    "timeMonth": 179,
+    "timeMonth": 183,
     "timeYear": 181,
     "dailyMinutesDown": {}
   }
