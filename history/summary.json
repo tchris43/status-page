@@ -5,16 +5,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/pizza.nextevent.click.ico",
     "slug": "jwt-pizza",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptime": "97.53%",
+    "uptimeDay": "22.77%",
+    "uptimeWeek": "88.97%",
+    "uptimeMonth": "97.46%",
+    "uptimeYear": "97.53%",
     "time": 181,
-    "timeDay": 114,
-    "timeWeek": 147,
+    "timeDay": 0,
+    "timeWeek": 143,
     "timeMonth": 183,
     "timeYear": 181,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-25": 233,
+      "2026-12-24": 879
+    }
   }
 ]
